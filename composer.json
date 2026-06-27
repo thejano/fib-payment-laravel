@@ -1,0 +1,56 @@
+{
+    "name": "thejano/fib-payment-laravel",
+    "description": "A Laravel package for FIB online payments using OAuth2 authentication.",
+    "type": "library",
+    "keywords": ["fib", "payment", "laravel", "iraq"],
+    "homepage": "https://github.com/thejano/fib-payment-laravel",
+    "authors": [
+        {
+            "name": "Dr. Pshtiwan",
+            "email": "kardoey@gmail.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/thejano/fib-payment-laravel/issues",
+        "source": "https://github.com/thejano/fib-payment-laravel"
+    },
+    "require": {
+        "ext-mbstring": "*",
+        "illuminate/http": "^9.0 || ^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/support": "^9.0 || ^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "php": ">=8.1"
+    },
+    "require-dev": {
+        "pestphp/pest": "^2.0 || ^3.0 || ^4.0",
+        "orchestra/testbench": "^9.0 || ^10.0 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "TheJano\\FibPayment\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "TheJano\\FibPayment\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "TheJano\\FibPayment\\Providers\\FibPaymentServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/pest"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "license": "MIT",
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}
